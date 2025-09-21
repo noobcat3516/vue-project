@@ -1,0 +1,22 @@
+.mainContainer {
+    display: flex;
+    max-width: 1320px;
+    margin: auto;
+    flex-direction: column;
+}
+
+.addContainer {
+    display: flex;
+    justify-content: center;
+}
+
+.changeContainer {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.mainAccounts {
+    display: flex;
+    flex-direction: row;
+}
